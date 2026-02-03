@@ -1,0 +1,8 @@
+
+{
+  "name": "Rawnaq Agency | وكالة رونق للدعاية والإعلان",
+  "description": "The premium digital marketing agency in Saudi Arabia and the Gulf, specializing in growth hacking, SEO, and creative branding.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
